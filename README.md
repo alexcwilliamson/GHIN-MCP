@@ -63,6 +63,8 @@ claude mcp add --scope user ghin -- node "C:/path/to/GHIN MCP/server.js"
 ## Example prompts
 
 - What's my handicap?
+- Show my golf handicap history
+- Show my summary of my golf stats
 - Show my last 10 scores.
 - Find Jane Smith in Ohio and show her recent scores.
 - What's my course handicap at Pebble Beach from each set of tees?
