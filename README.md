@@ -52,7 +52,7 @@ Then quit Claude Desktop completely (from the system tray on Windows) and reopen
 
 ### Claude Code
 
-The included `.mcp.json` registers the server for this folder. It contains an absolute path, so update it if the folder is somewhere else. Claude Code asks you to approve the server the first time.
+The included `.mcp.json` registers the server for this folder. Start Claude Code in this folder and it works without any path changes. Claude Code asks you to approve the server the first time.
 
 To make it available from any folder:
 
