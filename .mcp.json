@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ghin": {
+      "command": "node",
+      "args": ["C:/Users/bigal/RiderProjects/GHIN MCP/server.js"]
+    }
+  }
+}
